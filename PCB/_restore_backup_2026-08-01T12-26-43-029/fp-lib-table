@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "RP2040-Zero") (type "KiCad") (uri "/Users/eliott/Downloads/RP2040-Zero-KiCAD-main/RP2040-Zero.pretty") (options "") (descr ""))
+)
